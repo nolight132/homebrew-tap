@@ -1,6 +1,6 @@
 cask "sonora" do
-  version "0.50.3"
-  sha256 "65f2b470421dc462b75052680440b7391d9eceb8022f5ed8ea095a45c8f5d0a2"
+  version "0.51.0"
+  sha256 "da5c5418db5b025f629b7c5ea5e1082863c5d2fea77c20ae434c2bbb60831e9a"
 
   url "https://github.com/sonorahq/sonora/releases/download/v#{version}/sonora-v#{version}-macos.dmg"
   name "Sonora"
@@ -11,17 +11,13 @@ cask "sonora" do
   depends_on macos: :big_sur
 
   app "Sonora.app"
+  binary "#{appdir}/Sonora.app/Contents/MacOS/sonora"
+  bash_completion "#{appdir}/Sonora.app/Contents/Resources/completions/sonora.bash"
+  fish_completion "#{appdir}/Sonora.app/Contents/Resources/completions/sonora.fish"
+  zsh_completion "#{appdir}/Sonora.app/Contents/Resources/completions/_sonora"
 
   zap trash: [
     "~/Library/Application Support/sonora",
     "~/Library/Caches/sonora",
   ]
-
-  caveats <<~EOS
-    Sonora is signed ad-hoc rather than notarized, so Gatekeeper refuses to open it
-    until the quarantine attribute is cleared. Run this once after installing:
-
-      xattr -dr com.apple.quarantine "#{appdir}/Sonora.app"
-
-  EOS
 end
