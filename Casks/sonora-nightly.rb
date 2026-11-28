@@ -11,6 +11,10 @@ cask "sonora-nightly" do
   depends_on macos: :big_sur
 
   app "Sonora.app"
+  binary "#{appdir}/Sonora.app/Contents/MacOS/sonora"
+  bash_completion "#{appdir}/Sonora.app/Contents/Resources/completions/sonora.bash"
+  fish_completion "#{appdir}/Sonora.app/Contents/Resources/completions/sonora.fish"
+  zsh_completion "#{appdir}/Sonora.app/Contents/Resources/completions/_sonora"
 
   zap trash: [
     "~/Library/Application Support/sonora",
@@ -18,11 +22,6 @@ cask "sonora-nightly" do
   ]
 
   caveats <<~EOS
-    Sonora is signed ad-hoc rather than notarized, so Gatekeeper refuses to open it
-    until the quarantine attribute is cleared. Run this once after installing:
-
-      xattr -dr com.apple.quarantine "#{appdir}/Sonora.app"
-
     The sonorahq/sonora nightly workflow updates this cask after every nightly build.
   EOS
 end
