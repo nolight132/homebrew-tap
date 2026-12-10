@@ -1,9 +1,9 @@
 cask "tokativ" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.7.0"
-  sha256 arm:   "41b58e8fe5eb18ca1cb60ec952990543f3641381854072ce36f95642647c2675",
-         intel: "d650be664c7a1ce974e2b04b2b1145d22c7a4a2bddcbbf9bf0b1bff7716a4704"
+  version "0.8.0"
+  sha256 arm:   "5b659d79bb9c35666ea95e6598c1d7cab27bf42461efcec42c0a019d7500774f",
+         intel: "7d9890d37d791bc0a7cf3335b94ae638b1c9d55c928523b7f59b5d34e6bcedd9"
 
   url "https://github.com/nolight132/tokativ/releases/download/v#{version}/tokativ-v#{version}-#{arch}-apple-darwin.app.tar.gz"
   name "Tokativ"
