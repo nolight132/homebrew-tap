@@ -1,6 +1,6 @@
 cask "sonora" do
-  version "0.54.0"
-  sha256 "e10fbd69d5c46d6cd7a0865d53a2de7b15dbfff72dd643df03830a33a47fe66a"
+  version "0.55.0"
+  sha256 "d1ddc2ee48ab8e44f190072434d3fa07ccb24b21c7c7cea6079ecc605d2a5b91"
 
   url "https://github.com/sonorahq/sonora/releases/download/v#{version}/sonora-v#{version}-macos.dmg"
   name "Sonora"
