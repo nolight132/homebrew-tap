@@ -1,6 +1,6 @@
 cask "sonora-nightly" do
-  version "1.0.0-nightly.20270101"
-  sha256 "a9fa7b1f90b6a96c648c90c71e14aa2110904c594a16359dc9d3a3a81015d73d"
+  version "1.0.0-nightly.20270102"
+  sha256 "4b27c78776771faf2dcb43ec97b965dc5c978446446cc2cb9fff9e8e9f0dc953"
 
   url "https://github.com/sonorahq/sonora/releases/download/nightly-build/sonora-nightly-macos.dmg"
   name "Sonora Nightly"
